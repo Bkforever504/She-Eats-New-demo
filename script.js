@@ -1,0 +1,1 @@
+console.log('She Eats landing page loaded successfully!');
