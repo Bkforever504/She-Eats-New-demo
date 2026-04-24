@@ -2,44 +2,179 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>She Eats</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>She Eats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Fork_symbol.svg/1200px-Fork_symbol.svg.png" alt="She Eats Logo" class="logo">
-    <h1>She Eats</h1>
-    <p class="tagline">Discover cravings, moods, and magical meals.</p>
-  </header>
 
-  <section class="features">
-    <div class="feature">
-      <h2>🍽 Crave Compass™</h2>
-      <p>Find what you’re really in the mood for — swipe through taste, mood, or time of day.</p>
-    </div>
-    <div class="feature">
-      <h2>👶 Cravings for Two</h2>
-      <p>Pregnancy-safe food suggestions, healthy snacks, and wild cravings included.</p>
-    </div>
-    <div class="feature">
-      <h2>🌆 Map to Magic</h2>
-      <p>Explore top-rated, hidden gems, rooftop spots, speakeasies, and GPS-based recommendations.</p>
-    </div>
-    <div class="feature">
-      <h2>🍷 Need a Drink?</h2>
-      <p>Happy hour, cocktails, wine bars, and lounges — whatever your vibe is.</p>
-    </div>
-    <div class="feature">
-      <h2>🧔‍♂️ Men Mode</h2>
-      <p>Find hearty, bold bites when you’re ordering for the man in your life.</p>
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">She Eats</div>
+  <div class="nav-links">
+    <a href="#" onclick="showPage('landing');return false;">Home</a>
+    <a href="#" onclick="showPage('spots');return false;">Find Spots</a>
+    <a href="#" class="nav-cta" onclick="showPage('quiz');startQuiz();return false;">Find My Meal</a>
+  </div>
+</nav>
+
+<!-- ═══════════════ LANDING PAGE ═══════════════ -->
+<div id="landing-page" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">✦ Your Friend in the Kitchen.</div>
+      <h1 class="hero-title">What do you feel<br>like eating?</h1>
+      <p class="hero-sub">Tell us your mood, your cravings, and how much time you have. We'll find the perfect meal for right now.</p>
+      <div class="hero-ctas">
+        <button class="btn-primary" onclick="showPage('quiz');startQuiz()">Find my meal →</button>
+        <button class="btn-outline" onclick="showPage('spots')">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+          Find spots near me
+        </button>
+      </div>
     </div>
   </section>
 
-  <footer>
-    <p>© 2025 She Eats. Built for flavor, designed for women.</p>
+  <!-- EDITOR'S PICKS -->
+  <section class="picks">
+    <div class="picks-header">
+      <div class="section-label">EDITOR'S PICKS</div>
+      <h2 class="section-title">In season right now</h2>
+    </div>
+    <div class="picks-grid">
+      <div class="pick-card" style="--c1:#E8956D;--c2:#C4532A" onclick="showPage('quiz');startQuiz()">
+        <div class="pick-img" style="background:linear-gradient(135deg,var(--c1),var(--c2))">🍝</div>
+        <div class="pick-info">
+          <div class="pick-tag">Italian</div>
+          <div class="pick-name">Roasted Tomato Pasta</div>
+          <div class="pick-meta">25 min · Easy</div>
+        </div>
+      </div>
+      <div class="pick-card" style="--c1:#7CB87E;--c2:#3D7A55" onclick="showPage('quiz');startQuiz()">
+        <div class="pick-img" style="background:linear-gradient(135deg,var(--c1),var(--c2))">🥗</div>
+        <div class="pick-info">
+          <div class="pick-tag">Mediterranean</div>
+          <div class="pick-name">Mango Walnut Salad</div>
+          <div class="pick-meta">15 min · Fresh</div>
+        </div>
+      </div>
+      <div class="pick-card" style="--c1:#F4C557;--c2:#D4960A" onclick="showPage('quiz');startQuiz()">
+        <div class="pick-img" style="background:linear-gradient(135deg,var(--c1),var(--c2))">🍛</div>
+        <div class="pick-info">
+          <div class="pick-tag">Indian</div>
+          <div class="pick-name">Golden Lentil Dal</div>
+          <div class="pick-meta">40 min · Cozy</div>
+        </div>
+      </div>
+      <div class="pick-card" style="--c1:#B8A0D4;--c2:#7057A0" onclick="showPage('quiz');startQuiz()">
+        <div class="pick-img" style="background:linear-gradient(135deg,var(--c1),var(--c2))">🍱</div>
+        <div class="pick-info">
+          <div class="pick-tag">Japanese</div>
+          <div class="pick-name">Salmon Bento Bowl</div>
+          <div class="pick-meta">30 min · Elegant</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <div class="section-label">HOW IT WORKS</div>
+    <h2 class="section-title">Three steps to your<br>perfect meal</h2>
+    <div class="steps-row">
+      <div class="step-item">
+        <div class="step-circle">1</div>
+        <h4>Tell us your mood</h4>
+        <p>Are you stressed, treating yourself, or just super hungry?</p>
+      </div>
+      <div class="step-divider">—</div>
+      <div class="step-item">
+        <div class="step-circle">2</div>
+        <h4>Set your preferences</h4>
+        <p>Diet, cuisine, time — or skip it all and let us surprise you.</p>
+      </div>
+      <div class="step-divider">—</div>
+      <div class="step-item">
+        <div class="step-circle">3</div>
+        <h4>Get your match</h4>
+        <p>We serve up the meals you'll actually want to make or eat out.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">She Eats</div>
+    <p class="footer-tagline">Made for every craving, every mood, every woman.</p>
+    <p class="footer-copy">© 2025 She Eats. Built with love for flavor.</p>
   </footer>
 
-  <script src="script.js"></script>
+</div><!-- /landing -->
+
+<!-- ═══════════════ QUIZ PAGE ═══════════════ -->
+<div id="quiz-page" class="page">
+  <div class="quiz-wrap">
+
+    <div class="quiz-top">
+      <div class="quiz-counter">
+        <span id="step-num">01</span><span class="step-denom"> / 06</span>
+      </div>
+      <div class="quiz-bar" id="quiz-bar">
+        <div class="qbar-seg"></div>
+        <div class="qbar-seg"></div>
+        <div class="qbar-seg"></div>
+        <div class="qbar-seg"></div>
+        <div class="qbar-seg"></div>
+        <div class="qbar-seg"></div>
+      </div>
+    </div>
+
+    <div id="quiz-body" class="quiz-body">
+      <!-- rendered by JS -->
+    </div>
+
+    <div class="quiz-nav">
+      <button class="btn-back" id="btn-back" onclick="quizBack()">←</button>
+      <button class="btn-next" id="btn-next" onclick="quizNext()">Next →</button>
+    </div>
+
+  </div>
+</div><!-- /quiz -->
+
+<!-- ═══════════════ RESULTS PAGE ═══════════════ -->
+<div id="results-page" class="page">
+  <div class="results-wrap">
+    <div class="results-top">
+      <div class="section-label">✦ YOUR PERFECT MATCH</div>
+      <h2 class="section-title" style="margin-bottom:8px">We found your meal.</h2>
+      <p class="results-sub">Based on your mood and cravings, here's what we think you'll love right now.</p>
+    </div>
+    <div id="results-grid" class="results-grid"></div>
+    <div class="results-actions">
+      <button class="btn-primary" onclick="showPage('spots')">Find spots near me →</button>
+      <button class="btn-outline" onclick="showPage('quiz');startQuiz()">Start over</button>
+    </div>
+  </div>
+</div><!-- /results -->
+
+<!-- ═══════════════ SPOTS PAGE ═══════════════ -->
+<div id="spots-page" class="page">
+  <div class="spots-wrap">
+    <div class="section-label">NEARBY</div>
+    <h2 class="section-title">Spots near you</h2>
+    <p class="spots-sub">Curated places worth a walk — brunches, bistros, and treats.</p>
+    <div id="map"></div>
+    <div id="restaurant-list" class="restaurant-list"></div>
+    <div style="height:40px"></div>
+  </div>
+</div><!-- /spots -->
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
