@@ -2,43 +2,175 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>She Eats</title>
+  <title>She Eats — Find Your Next Favorite Bite</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Fork_symbol.svg/1200px-Fork_symbol.svg.png" alt="She Eats Logo" class="logo">
-    <h1>She Eats</h1>
-    <p class="tagline">Discover cravings, moods, and magical meals.</p>
-  </header>
 
-  <section class="features">
-    <div class="feature">
-      <h2>🍽 Crave Compass™</h2>
-      <p>Find what you’re really in the mood for — swipe through taste, mood, or time of day.</p>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">🍴 She Eats</span>
+      <a href="#pricing" class="btn btn-sm">Get Early Access</a>
     </div>
-    <div class="feature">
-      <h2>👶 Cravings for Two</h2>
-      <p>Pregnancy-safe food suggestions, healthy snacks, and wild cravings included.</p>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="badge">Now in Beta — Limited Spots</span>
+      <h1>Your personal<br><span class="accent">food oracle.</span></h1>
+      <p class="hero-sub">Mood-based cravings, pregnancy-safe picks, hidden gem restaurants, and happy hour — all in one app built for women.</p>
+      <form class="waitlist-form" id="waitlistForm">
+        <input type="email" id="emailInput" placeholder="your@email.com" required>
+        <button type="submit" class="btn btn-primary">Join the Waitlist</button>
+      </form>
+      <p class="social-proof-mini">✨ 2,400+ women already on the list</p>
     </div>
-    <div class="feature">
-      <h2>🌆 Map to Magic</h2>
-      <p>Explore top-rated, hidden gems, rooftop spots, speakeasies, and GPS-based recommendations.</p>
-    </div>
-    <div class="feature">
-      <h2>🍷 Need a Drink?</h2>
-      <p>Happy hour, cocktails, wine bars, and lounges — whatever your vibe is.</p>
-    </div>
-    <div class="feature">
-      <h2>🧔‍♂️ Men Mode</h2>
-      <p>Find hearty, bold bites when you’re ordering for the man in your life.</p>
+    <div class="hero-cards">
+      <div class="mini-card">🌮 "Spicy but make it cute"</div>
+      <div class="mini-card pink">🥂 Happy hour in 15 min</div>
+      <div class="mini-card">🤰 Pregnancy-safe sushi? Yes.</div>
     </div>
   </section>
 
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <h2 class="section-title">Everything your appetite asked for</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🍽</div>
+        <h3>Crave Compass™</h3>
+        <p>Swipe through taste, mood, or time of day. Stop staring at menus — let us choose.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👶</div>
+        <h3>Cravings for Two</h3>
+        <p>Pregnancy-safe food suggestions, healthy snacks, and wild cravings fully included.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌆</div>
+        <h3>Map to Magic</h3>
+        <p>Hidden gems, rooftop spots, and speakeasies near you — GPS-powered discovery.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🍷</div>
+        <h3>Need a Drink?</h3>
+        <p>Happy hour alerts, cocktail bars, wine lounges — whatever your vibe is, tonight.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧔‍♂️</div>
+        <h3>Men Mode</h3>
+        <p>Find hearty, bold bites when you're ordering for the man in your life.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✨</div>
+        <h3>AI Taste Profile</h3>
+        <p>The more you use it, the smarter it gets. Personalized recs that actually hit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="reviews">
+    <h2 class="section-title">Women are obsessed</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p>"Finally an app that gets that I want something cute AND filling. She Eats is the bestie I never had."</p>
+        <span class="testi-author">— Aaliyah M., Atlanta</span>
+      </div>
+      <div class="testi-card">
+        <p>"Used Cravings for Two my whole third trimester. Literally saved me from eating plain crackers every night."</p>
+        <span class="testi-author">— Jasmine R., Chicago</span>
+      </div>
+      <div class="testi-card">
+        <p>"Found a rooftop cocktail bar 4 blocks from my office I'd never heard of. She Eats is magic."</p>
+        <span class="testi-author">— Priya K., NYC</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <h2 class="section-title">Simple pricing. Real value.</h2>
+    <p class="section-sub">Start free. Upgrade when you're obsessed.</p>
+    <div class="pricing-grid">
+
+      <div class="plan-card">
+        <div class="plan-name">Free</div>
+        <div class="plan-price">$0 <span>/mo</span></div>
+        <ul class="plan-features">
+          <li>✅ Crave Compass™ (5/day)</li>
+          <li>✅ Basic map discovery</li>
+          <li>✅ Happy hour alerts</li>
+          <li>❌ AI Taste Profile</li>
+          <li>❌ Cravings for Two</li>
+          <li>❌ Hidden gems unlock</li>
+        </ul>
+        <a href="#waitlist" class="btn btn-outline">Start Free</a>
+      </div>
+
+      <div class="plan-card featured">
+        <div class="plan-badge">Most Popular</div>
+        <div class="plan-name">She Eats+</div>
+        <div class="plan-price">$7.99 <span>/mo</span></div>
+        <ul class="plan-features">
+          <li>✅ Unlimited Crave Compass™</li>
+          <li>✅ Full map with hidden gems</li>
+          <li>✅ Happy hour + drink recs</li>
+          <li>✅ AI Taste Profile</li>
+          <li>✅ Cravings for Two</li>
+          <li>✅ Men Mode</li>
+        </ul>
+        <a href="#waitlist" class="btn btn-primary">Get Early Access</a>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-name">Annual</div>
+        <div class="plan-price">$59 <span>/yr</span></div>
+        <div class="plan-savings">Save $36 vs monthly</div>
+        <ul class="plan-features">
+          <li>✅ Everything in She Eats+</li>
+          <li>✅ Priority new features</li>
+          <li>✅ Exclusive city guides</li>
+          <li>✅ Early beta access</li>
+          <li>✅ Founding member badge</li>
+          <li>✅ Cancel anytime</li>
+        </ul>
+        <a href="#waitlist" class="btn btn-outline">Lock In the Deal</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA -->
+  <section class="bottom-cta" id="waitlist">
+    <h2>Ready to eat better?</h2>
+    <p>Join 2,400+ women discovering their next favorite bite.</p>
+    <form class="waitlist-form" id="waitlistForm2">
+      <input type="email" id="emailInput2" placeholder="your@email.com" required>
+      <button type="submit" class="btn btn-primary">Claim My Spot</button>
+    </form>
+    <p class="fine-print">No spam. No filler. Just flavor. 🍴</p>
+  </section>
+
+  <!-- FOOTER -->
   <footer>
-    <p>© 2025 She Eats. Built for flavor, designed for women.</p>
+    <div class="footer-inner">
+      <span class="nav-logo">🍴 She Eats</span>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </div>
+      <p>© 2025 She Eats. Built for flavor, designed for women.</p>
+    </div>
   </footer>
+
+  <div class="toast" id="toast">🎉 You're on the list! We'll be in touch.</div>
 
   <script src="script.js"></script>
 </body>
