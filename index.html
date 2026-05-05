@@ -2,42 +2,286 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>She Eats</title>
+  <title>She Eats — Discover Your Next Obsession</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="She Eats helps you discover cravings, moods, and magical meals. Your personal food compass — from pregnancy cravings to rooftop cocktails.">
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Fork_symbol.svg/1200px-Fork_symbol.svg.png" alt="She Eats Logo" class="logo">
-    <h1>She Eats</h1>
-    <p class="tagline">Discover cravings, moods, and magical meals.</p>
-  </header>
 
-  <section class="features">
-    <div class="feature">
-      <h2>🍽 Crave Compass™</h2>
-      <p>Find what you’re really in the mood for — swipe through taste, mood, or time of day.</p>
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="nav-logo">🍴</span>
+        <span class="nav-title">She Eats</span>
+      </div>
+      <a href="#download" class="btn btn-sm">Get the App</a>
     </div>
-    <div class="feature">
-      <h2>👶 Cravings for Two</h2>
-      <p>Pregnancy-safe food suggestions, healthy snacks, and wild cravings included.</p>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">✨ Your personal food compass</div>
+      <h1 class="hero-headline">
+        Discover your next<br><em>obsession.</em>
+      </h1>
+      <p class="hero-sub">
+        From pregnancy cravings to rooftop cocktails — She Eats finds exactly what you're in the mood for, every single time.
+      </p>
+      <div class="hero-ctas">
+        <a href="#download" class="btn btn-primary">
+          <span class="btn-icon">🍎</span> Download on App Store
+        </a>
+        <a href="#features" class="btn btn-ghost">See How It Works</a>
+      </div>
+      <p class="hero-note">Free · iOS · No sign-up required to browse</p>
     </div>
-    <div class="feature">
-      <h2>🌆 Map to Magic</h2>
-      <p>Explore top-rated, hidden gems, rooftop spots, speakeasies, and GPS-based recommendations.</p>
-    </div>
-    <div class="feature">
-      <h2>🍷 Need a Drink?</h2>
-      <p>Happy hour, cocktails, wine bars, and lounges — whatever your vibe is.</p>
-    </div>
-    <div class="feature">
-      <h2>🧔‍♂️ Men Mode</h2>
-      <p>Find hearty, bold bites when you’re ordering for the man in your life.</p>
+    <div class="hero-visual">
+      <div class="phone-mockup">
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <div class="app-header-mock">
+              <span>🍴 She Eats</span>
+              <span class="app-dot"></span>
+            </div>
+            <div class="app-card-mock card-1">
+              <span class="card-emoji">🌮</span>
+              <span class="card-label">Taco Tuesday?</span>
+            </div>
+            <div class="app-card-mock card-2">
+              <span class="card-emoji">🍜</span>
+              <span class="card-label">Cozy ramen night</span>
+            </div>
+            <div class="app-card-mock card-3">
+              <span class="card-emoji">🍷</span>
+              <span class="card-label">Wine & cheese bar</span>
+            </div>
+            <div class="app-compass">
+              <div class="compass-ring">
+                <span class="compass-label top">Sweet</span>
+                <span class="compass-label right">Spicy</span>
+                <span class="compass-label bottom">Savory</span>
+                <span class="compass-label left">Fresh</span>
+                <div class="compass-dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-glow"></div>
+      </div>
     </div>
   </section>
 
-  <footer>
-    <p>© 2025 She Eats. Built for flavor, designed for women.</p>
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <span class="section-tag">Everything you need</span>
+      <h2>Built for every craving, every mood.</h2>
+      <p class="section-sub">Five powerful tools that make deciding where to eat actually exciting.</p>
+    </div>
+
+    <div class="features-grid">
+
+      <div class="feature-card feature-large">
+        <div class="feature-icon-wrap icon-green">
+          <span class="feature-icon">🍽</span>
+        </div>
+        <div class="feature-body">
+          <h3>Crave Compass™</h3>
+          <p>Swipe through taste profiles, moods, and times of day to find exactly what you're really in the mood for — no more "I don't know, what do you want?"</p>
+          <ul class="feature-bullets">
+            <li>Mood-based filtering</li>
+            <li>Time-of-day suggestions</li>
+            <li>Flavor profile matching</li>
+          </ul>
+        </div>
+        <div class="feature-preview">
+          <div class="mini-swipe">
+            <div class="swipe-card active">🍕 <span>Pizza night</span></div>
+            <div class="swipe-card">🥗 <span>Light & fresh</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-wrap icon-rose">
+          <span class="feature-icon">👶</span>
+        </div>
+        <h3>Cravings for Two</h3>
+        <p>Pregnancy-safe suggestions, healthy snacks, and yes — the wild cravings are welcome here too.</p>
+        <div class="feature-tags">
+          <span class="tag">Pregnancy-safe</span>
+          <span class="tag">Nutritionist tips</span>
+          <span class="tag">Wild cravings ok</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-wrap icon-amber">
+          <span class="feature-icon">🌆</span>
+        </div>
+        <h3>Map to Magic</h3>
+        <p>Hidden gems, rooftop spots, speakeasies, and GPS-powered picks you won't find anywhere else.</p>
+        <div class="feature-tags">
+          <span class="tag">GPS-powered</span>
+          <span class="tag">Hidden gems</span>
+          <span class="tag">Rooftop views</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-wrap icon-purple">
+          <span class="feature-icon">🍷</span>
+        </div>
+        <h3>Need a Drink?</h3>
+        <p>Happy hour alerts, cocktail bars, wine lounges, and speakeasies curated for your vibe.</p>
+        <div class="feature-tags">
+          <span class="tag">Happy hour</span>
+          <span class="tag">Wine bars</span>
+          <span class="tag">Cocktail spots</span>
+        </div>
+      </div>
+
+      <div class="feature-card feature-wide">
+        <div class="feature-icon-wrap icon-navy">
+          <span class="feature-icon">🧔‍♂️</span>
+        </div>
+        <div class="feature-body">
+          <h3>Men Mode</h3>
+          <p>Ordering for the man in your life? Switch to Men Mode for hearty, bold bites — steakhouses, BBQ joints, and protein-packed spots he'll actually love.</p>
+        </div>
+        <div class="men-mode-preview">
+          <div class="men-card">🥩 Steakhouse</div>
+          <div class="men-card">🍔 Best Burgers</div>
+          <div class="men-card">🔥 BBQ & Ribs</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how">
+    <div class="section-header">
+      <span class="section-tag">Simple by design</span>
+      <h2>Three taps to your next favorite meal.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-icon">😌</div>
+        <h4>Tell us your mood</h4>
+        <p>Feeling adventurous? Cozy? Hungover? We have a mode for that.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-icon">📍</div>
+        <h4>We find the magic</h4>
+        <p>GPS + curated data surfaces places you'd never have found on your own.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-icon">🌟</div>
+        <h4>Go eat something amazing</h4>
+        <p>One tap to navigate, call, or save for later. That's it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header">
+      <span class="section-tag">She Eats loves</span>
+      <h2>Real women, real cravings.</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"The Crave Compass is genuinely witchcraft. It knew I wanted spicy ramen at 11pm better than I did."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MK</div>
+          <div>
+            <strong>Maya K.</strong>
+            <span>New York, NY</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card testimonial-featured">
+        <div class="stars">★★★★★</div>
+        <p>"I'm 7 months pregnant and Cravings for Two has been my lifeline. Finally an app that doesn't judge me for wanting pickles with ice cream."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SL</div>
+          <div>
+            <strong>Sarah L.</strong>
+            <span>Austin, TX</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Map to Magic took me to a speakeasy hidden behind a bookshelf. I live for this app."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JR</div>
+          <div>
+            <strong>Jasmine R.</strong>
+            <span>Chicago, IL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD CTA -->
+  <section class="download-cta" id="download">
+    <div class="download-inner">
+      <div class="download-text">
+        <h2>Your next obsession is one tap away.</h2>
+        <p>Download She Eats free on the App Store. No account needed to start exploring.</p>
+        <div class="download-btns">
+          <a href="#" class="btn btn-primary btn-large">
+            <span class="btn-icon">🍎</span>
+            <span>
+              <small>Download on the</small>
+              App Store
+            </span>
+          </a>
+        </div>
+        <p class="download-note">iOS 16+ · Free · No ads, ever</p>
+      </div>
+      <div class="download-visual">
+        <div class="download-badge">
+          <span class="badge-num">4.9</span>
+          <div class="badge-stars">★★★★★</div>
+          <span class="badge-label">App Store Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo">🍴</span>
+        <span class="nav-title">She Eats</span>
+        <p>Built for flavor, designed for women.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>© 2025 She Eats. All rights reserved.</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
